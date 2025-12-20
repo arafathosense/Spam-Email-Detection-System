@@ -1,6 +1,6 @@
 # 📧 Spam Email Detection System
 
-**Author**
+**👨‍💻Author**
 * **HOSEN ARAFAT ([arafathosense](https://github.com/arafathosense))**
 * **Software Engineer| China**
 * **Research Interests: Artificial Intelligence and Computer Vision**
